@@ -2,7 +2,7 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid "6c76b723-bf8a-4ad3-9ada-ee053c8058d2")
+	(uuid "8d930a7c-c19d-4feb-b87a-d6b8c93b1e60")
 	(paper "A4")
 	(lib_symbols
 		(symbol "Connector:Conn_01x04_Pin"
@@ -1117,7 +1117,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "517324be-c5c0-4e01-93f3-b53b59609289")
-		(property "Reference" "J2"
+		(property "Reference" "J3"
 			(at 123.825 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1195,7 +1195,7 @@
 		(instances
 			(project "MCU Datalogger"
 				(path "/674ac898-d32a-41d6-80bb-f2358794dcb8/6aeec538-3e8e-43df-84a7-71ad1d93f05b"
-					(reference "J2")
+					(reference "J3")
 					(unit 1)
 				)
 			)
@@ -1212,7 +1212,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "aaf56488-35d7-464a-9006-a94e2be719cb")
-		(property "Reference" "J3"
+		(property "Reference" "J2"
 			(at 103.505 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1305,7 +1305,7 @@
 		(instances
 			(project "MCU Datalogger"
 				(path "/674ac898-d32a-41d6-80bb-f2358794dcb8/6aeec538-3e8e-43df-84a7-71ad1d93f05b"
-					(reference "J3")
+					(reference "J2")
 					(unit 1)
 				)
 			)

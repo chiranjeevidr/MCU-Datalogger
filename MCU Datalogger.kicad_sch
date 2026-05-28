@@ -2588,7 +2588,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole")
-		(at 152.5554 114.8556 0)
+		(at 250.19 140.97 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2598,8 +2598,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0b1b8f9a-b019-4c91-a49d-0bac65b6c9a8")
-		(property "Reference" "H3"
-			(at 155.0954 113.5855 0)
+		(property "Reference" "H4"
+			(at 252.73 139.6999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2610,7 +2610,7 @@
 			)
 		)
 		(property "Value" "MountingHole"
-			(at 155.0954 116.1255 0)
+			(at 252.73 142.2399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2621,7 +2621,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 152.5554 114.8556 0)
+			(at 250.19 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2632,7 +2632,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 152.5554 114.8556 0)
+			(at 250.19 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2643,7 +2643,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
-			(at 152.5554 114.8556 0)
+			(at 250.19 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2656,7 +2656,7 @@
 		(instances
 			(project "MCU Datalogger"
 				(path "/674ac898-d32a-41d6-80bb-f2358794dcb8"
-					(reference "H3")
+					(reference "H4")
 					(unit 1)
 				)
 			)
@@ -2664,7 +2664,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 119.9195 73.8036 0)
+		(at 240.03 65.532 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2674,8 +2674,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1359732c-f838-4756-a674-febff6ef39c9")
-		(property "Reference" "R5"
-			(at 122.4595 72.5335 0)
+		(property "Reference" "R7"
+			(at 242.57 64.2619 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2686,7 +2686,7 @@
 			)
 		)
 		(property "Value" "R"
-			(at 122.4595 75.0735 0)
+			(at 242.57 66.8019 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2697,7 +2697,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 118.1415 73.8036 90)
+			(at 238.252 65.532 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2708,7 +2708,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 119.9195 73.8036 0)
+			(at 240.03 65.532 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2719,7 +2719,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 119.9195 73.8036 0)
+			(at 240.03 65.532 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2738,7 +2738,7 @@
 		(instances
 			(project "MCU Datalogger"
 				(path "/674ac898-d32a-41d6-80bb-f2358794dcb8"
-					(reference "R5")
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -2746,7 +2746,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 184.15 50.8 0)
+		(at 240.03 49.022 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2757,27 +2757,29 @@
 		(fields_autoplaced yes)
 		(uuid "175a2ab9-66e5-46a5-9dcc-35afe6ca5566")
 		(property "Reference" "D2"
-			(at 182.5625 44.45 0)
+			(at 243.84 49.3394 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Value" "LED"
-			(at 182.5625 46.99 0)
+			(at 243.84 51.8794 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
-			(at 184.15 50.8 0)
+			(at 240.03 49.022 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2788,7 +2790,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 184.15 50.8 0)
+			(at 240.03 49.022 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2799,7 +2801,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 184.15 50.8 0)
+			(at 240.03 49.022 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2810,7 +2812,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 184.15 50.8 0)
+			(at 240.03 49.022 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2837,7 +2839,7 @@
 	)
 	(symbol
 		(lib_id "Device:Battery")
-		(at 194.31 104.14 0)
+		(at 264.16 42.672 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2848,7 +2850,7 @@
 		(fields_autoplaced yes)
 		(uuid "207b1054-cef3-446e-bfe1-b24e364b854b")
 		(property "Reference" "BT1"
-			(at 198.12 102.2984 0)
+			(at 267.97 40.8304 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2859,7 +2861,7 @@
 			)
 		)
 		(property "Value" "Battery"
-			(at 198.12 104.8384 0)
+			(at 267.97 43.3704 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2870,7 +2872,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 194.31 102.616 90)
+			(at 264.16 41.148 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2881,7 +2883,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 194.31 102.616 90)
+			(at 264.16 41.148 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2892,7 +2894,7 @@
 			)
 		)
 		(property "Description" "Multiple-cell battery"
-			(at 194.31 104.14 0)
+			(at 264.16 42.672 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2903,7 +2905,7 @@
 			)
 		)
 		(property "Sim.Device" "V"
-			(at 194.31 104.14 0)
+			(at 264.16 42.672 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2914,7 +2916,7 @@
 			)
 		)
 		(property "Sim.Type" "DC"
-			(at 194.31 104.14 0)
+			(at 264.16 42.672 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2925,7 +2927,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=+ 2=-"
-			(at 194.31 104.14 0)
+			(at 264.16 42.672 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2952,7 +2954,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 111.9088 74.0392 0)
+		(at 151.13 45.212 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2962,30 +2964,28 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "25b848b9-4842-4eae-9584-3b1f6c638881")
-		(property "Reference" "R4"
-			(at 114.4488 72.7691 0)
+		(property "Reference" "R5"
+			(at 151.13 39.7528 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "R"
-			(at 114.4488 75.3091 0)
+			(at 151.13 42.2928 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 110.1308 74.0392 90)
+			(at 151.13 46.99 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2996,7 +2996,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 111.9088 74.0392 0)
+			(at 151.13 45.212 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3007,7 +3007,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 111.9088 74.0392 0)
+			(at 151.13 45.212 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3026,7 +3026,7 @@
 		(instances
 			(project "MCU Datalogger"
 				(path "/674ac898-d32a-41d6-80bb-f2358794dcb8"
-					(reference "R4")
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -3034,7 +3034,7 @@
 	)
 	(symbol
 		(lib_id "Device:Crystal")
-		(at 245.11 104.14 0)
+		(at 32.512 53.848 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3044,28 +3044,30 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "277f9ddb-3b9d-42b0-b2f2-19176be4db2e")
-		(property "Reference" "Y2"
-			(at 245.11 96.52 0)
+		(property "Reference" "Y1"
+			(at 36.322 52.5779 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Value" "Crystal"
-			(at 245.11 99.06 0)
+			(at 36.322 55.1179 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
-			(at 245.11 104.14 0)
+			(at 32.512 53.848 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3076,7 +3078,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 245.11 104.14 0)
+			(at 32.512 53.848 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3087,7 +3089,7 @@
 			)
 		)
 		(property "Description" "Two pin crystal"
-			(at 245.11 104.14 0)
+			(at 32.512 53.848 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3106,7 +3108,7 @@
 		(instances
 			(project "MCU Datalogger"
 				(path "/674ac898-d32a-41d6-80bb-f2358794dcb8"
-					(reference "Y2")
+					(reference "Y1")
 					(unit 1)
 				)
 			)
@@ -3114,7 +3116,7 @@
 	)
 	(symbol
 		(lib_id "ATMEGA328P-AU:ATMEGA328P-AU")
-		(at 49.53 46.99 0)
+		(at 212.09 62.992 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3125,7 +3127,7 @@
 		(fields_autoplaced yes)
 		(uuid "2d6395a9-44ee-44e7-a990-def3125c5769")
 		(property "Reference" "U4"
-			(at 49.53 13.97 0)
+			(at 212.09 29.972 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3135,7 +3137,7 @@
 			)
 		)
 		(property "Value" "ATMEGA328P-AU"
-			(at 49.53 16.51 0)
+			(at 212.09 32.512 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3145,7 +3147,7 @@
 			)
 		)
 		(property "Footprint" "ATMEGA328P-AU:QFP80P900X900X120-32N"
-			(at 49.53 46.99 0)
+			(at 212.09 62.992 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3157,7 +3159,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 49.53 46.99 0)
+			(at 212.09 62.992 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3168,7 +3170,7 @@
 			)
 		)
 		(property "Description" "AVR AVR® ATmega Microcontroller IC 8-Bit 20MHz 32KB (16K x 16) FLASH 32-TQFP (7x7)"
-			(at 49.53 46.99 0)
+			(at 212.09 62.992 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3180,7 +3182,7 @@
 			)
 		)
 		(property "MF" "Microchip Technology"
-			(at 49.53 46.99 0)
+			(at 212.09 62.992 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3192,7 +3194,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" "1.20mm"
-			(at 49.53 46.99 0)
+			(at 212.09 62.992 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3204,7 +3206,7 @@
 			)
 		)
 		(property "Package" "TQFP-32 Microchip"
-			(at 49.53 46.99 0)
+			(at 212.09 62.992 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3216,7 +3218,7 @@
 			)
 		)
 		(property "Price" "None"
-			(at 49.53 46.99 0)
+			(at 212.09 62.992 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3228,7 +3230,7 @@
 			)
 		)
 		(property "Check_prices" "https://www.snapeda.com/parts/ATMEGA328P-AU/Microchip+Technology/view-part/?ref=eda"
-			(at 49.53 46.99 0)
+			(at 212.09 62.992 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3240,7 +3242,7 @@
 			)
 		)
 		(property "STANDARD" "IPC-7351B"
-			(at 49.53 46.99 0)
+			(at 212.09 62.992 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3252,7 +3254,7 @@
 			)
 		)
 		(property "PARTREV" "8271A"
-			(at 49.53 46.99 0)
+			(at 212.09 62.992 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3264,7 +3266,7 @@
 			)
 		)
 		(property "SnapEDA_Link" "https://www.snapeda.com/parts/ATMEGA328P-AU/Microchip+Technology/view-part/?ref=snap"
-			(at 49.53 46.99 0)
+			(at 212.09 62.992 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3276,7 +3278,7 @@
 			)
 		)
 		(property "MP" "ATMEGA328P-AU"
-			(at 49.53 46.99 0)
+			(at 212.09 62.992 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3288,7 +3290,7 @@
 			)
 		)
 		(property "Availability" "In Stock"
-			(at 49.53 46.99 0)
+			(at 212.09 62.992 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3300,7 +3302,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Microchip"
-			(at 49.53 46.99 0)
+			(at 212.09 62.992 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3418,7 +3420,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 62.1958 75.4528 0)
+		(at 173.228 94.234 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3428,30 +3430,28 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "32893eee-dcf3-4aba-9c79-8c46713f64e5")
-		(property "Reference" "R7"
-			(at 64.7358 74.1827 0)
+		(property "Reference" "R6"
+			(at 173.228 88.6312 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "R"
-			(at 64.7358 76.7227 0)
+			(at 173.228 91.1712 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 60.4178 75.4528 90)
+			(at 173.228 96.012 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3462,7 +3462,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 62.1958 75.4528 0)
+			(at 173.228 94.234 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3473,7 +3473,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 62.1958 75.4528 0)
+			(at 173.228 94.234 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3492,7 +3492,7 @@
 		(instances
 			(project "MCU Datalogger"
 				(path "/674ac898-d32a-41d6-80bb-f2358794dcb8"
-					(reference "R7")
+					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -3500,7 +3500,7 @@
 	)
 	(symbol
 		(lib_id "Memory_EEPROM:24LC1025")
-		(at 123.4536 107.95 0)
+		(at 83.058 130.302 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3510,8 +3510,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3e0542f3-ac28-4935-b27d-09b80fa68360")
-		(property "Reference" "U2"
-			(at 125.5969 97.79 0)
+		(property "Reference" "U3"
+			(at 85.2013 120.142 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3522,7 +3522,7 @@
 			)
 		)
 		(property "Value" "24LC1025"
-			(at 125.5969 100.33 0)
+			(at 85.2013 122.682 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3533,7 +3533,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 123.4536 107.95 0)
+			(at 83.058 130.302 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3544,7 +3544,7 @@
 			)
 		)
 		(property "Datasheet" "http://ww1.microchip.com/downloads/en/DeviceDoc/21941B.pdf"
-			(at 123.4536 107.95 0)
+			(at 83.058 130.302 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3555,7 +3555,7 @@
 			)
 		)
 		(property "Description" "I2C Serial EEPROM, 1024Kb, DIP-8/SOIC-8/TSSOP-8/DFN-8"
-			(at 123.4536 107.95 0)
+			(at 83.058 130.302 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3592,7 +3592,7 @@
 		(instances
 			(project "MCU Datalogger"
 				(path "/674ac898-d32a-41d6-80bb-f2358794dcb8"
-					(reference "U2")
+					(reference "U3")
 					(unit 1)
 				)
 			)
@@ -3600,7 +3600,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Polarized")
-		(at 204.47 73.66 0)
+		(at 251.46 43.942 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3611,7 +3611,7 @@
 		(fields_autoplaced yes)
 		(uuid "401bbec2-d19e-48dd-884d-73441d26f43a")
 		(property "Reference" "C5"
-			(at 208.28 71.5009 0)
+			(at 255.27 41.7829 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3622,7 +3622,7 @@
 			)
 		)
 		(property "Value" "C_Polarized"
-			(at 208.28 74.0409 0)
+			(at 255.27 44.3229 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3633,7 +3633,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 205.4352 77.47 0)
+			(at 252.4252 47.752 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3644,7 +3644,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 204.47 73.66 0)
+			(at 251.46 43.942 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3655,7 +3655,7 @@
 			)
 		)
 		(property "Description" "Polarized capacitor"
-			(at 204.47 73.66 0)
+			(at 251.46 43.942 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3682,7 +3682,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 91.411 73.3324 0)
+		(at 105.156 129.794 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3692,8 +3692,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4c501d03-57ca-424c-a759-e80231ad9b84")
-		(property "Reference" "R2"
-			(at 93.951 72.0623 0)
+		(property "Reference" "R3"
+			(at 107.696 128.5239 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3704,7 +3704,7 @@
 			)
 		)
 		(property "Value" "R"
-			(at 93.951 74.6023 0)
+			(at 107.696 131.0639 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3715,7 +3715,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 89.633 73.3324 90)
+			(at 103.378 129.794 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3726,7 +3726,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 91.411 73.3324 0)
+			(at 105.156 129.794 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3737,7 +3737,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 91.411 73.3324 0)
+			(at 105.156 129.794 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3756,7 +3756,7 @@
 		(instances
 			(project "MCU Datalogger"
 				(path "/674ac898-d32a-41d6-80bb-f2358794dcb8"
-					(reference "R2")
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -3764,7 +3764,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 75.6254 74.746 0)
+		(at 119.126 130.048 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3774,8 +3774,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "523c13ae-d283-41b3-939f-f0bc29e68044")
-		(property "Reference" "R6"
-			(at 78.1654 73.4759 0)
+		(property "Reference" "R4"
+			(at 121.666 128.7779 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3786,7 +3786,7 @@
 			)
 		)
 		(property "Value" "R"
-			(at 78.1654 76.0159 0)
+			(at 121.666 131.3179 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3797,7 +3797,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 73.8474 74.746 90)
+			(at 117.348 130.048 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3808,7 +3808,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 75.6254 74.746 0)
+			(at 119.126 130.048 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3819,7 +3819,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 75.6254 74.746 0)
+			(at 119.126 130.048 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3838,7 +3838,7 @@
 		(instances
 			(project "MCU Datalogger"
 				(path "/674ac898-d32a-41d6-80bb-f2358794dcb8"
-					(reference "R6")
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -3846,7 +3846,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 176.4651 74.0392 0)
+		(at 151.13 78.232 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3857,7 +3857,7 @@
 		(fields_autoplaced yes)
 		(uuid "72a20411-de33-41f5-bf06-eb6d48747a6c")
 		(property "Reference" "C3"
-			(at 180.2751 72.7691 0)
+			(at 154.94 76.9619 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3868,7 +3868,7 @@
 			)
 		)
 		(property "Value" "C"
-			(at 180.2751 75.3091 0)
+			(at 154.94 79.5019 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3879,7 +3879,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 177.4303 77.8492 0)
+			(at 152.0952 82.042 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3890,7 +3890,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 176.4651 74.0392 0)
+			(at 151.13 78.232 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3901,7 +3901,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 176.4651 74.0392 0)
+			(at 151.13 78.232 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3928,7 +3928,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 190.1303 73.0968 0)
+		(at 172.72 31.242 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3939,29 +3939,27 @@
 		(fields_autoplaced yes)
 		(uuid "7f822c60-e93b-461a-92a2-daa80d8f763f")
 		(property "Reference" "C4"
-			(at 193.9403 71.8267 0)
+			(at 172.72 23.622 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "C"
-			(at 193.9403 74.3667 0)
+			(at 172.72 26.162 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 191.0955 76.9068 0)
+			(at 176.53 30.2768 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3972,7 +3970,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 190.1303 73.0968 0)
+			(at 172.72 31.242 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3983,7 +3981,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 190.1303 73.0968 0)
+			(at 172.72 31.242 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4010,7 +4008,7 @@
 	)
 	(symbol
 		(lib_id "Memory_EEPROM:24LC1025")
-		(at 91.44 107.95 0)
+		(at 51.0444 130.302 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4021,7 +4019,7 @@
 		(fields_autoplaced yes)
 		(uuid "93ebe693-ddc8-4f99-850a-dd9a0798c357")
 		(property "Reference" "U1"
-			(at 93.5833 97.79 0)
+			(at 53.1877 120.142 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4032,7 +4030,7 @@
 			)
 		)
 		(property "Value" "24LC1025"
-			(at 93.5833 100.33 0)
+			(at 53.1877 122.682 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4043,7 +4041,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 91.44 107.95 0)
+			(at 51.0444 130.302 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4054,7 +4052,7 @@
 			)
 		)
 		(property "Datasheet" "http://ww1.microchip.com/downloads/en/DeviceDoc/21941B.pdf"
-			(at 91.44 107.95 0)
+			(at 51.0444 130.302 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4065,7 +4063,7 @@
 			)
 		)
 		(property "Description" "I2C Serial EEPROM, 1024Kb, DIP-8/SOIC-8/TSSOP-8/DFN-8"
-			(at 91.44 107.95 0)
+			(at 51.0444 130.302 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4110,7 +4108,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 82.55 73.66 0)
+		(at 104.14 47.498 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4120,8 +4118,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a36302e8-a85b-4d06-8bc6-2109edd94939")
-		(property "Reference" "R1"
-			(at 85.09 72.3899 0)
+		(property "Reference" "R2"
+			(at 106.68 46.2279 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4132,7 +4130,7 @@
 			)
 		)
 		(property "Value" "R"
-			(at 85.09 74.9299 0)
+			(at 106.68 48.7679 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4143,7 +4141,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 80.772 73.66 90)
+			(at 102.362 47.498 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4154,7 +4152,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 82.55 73.66 0)
+			(at 104.14 47.498 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4165,7 +4163,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 82.55 73.66 0)
+			(at 104.14 47.498 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4184,7 +4182,7 @@
 		(instances
 			(project "MCU Datalogger"
 				(path "/674ac898-d32a-41d6-80bb-f2358794dcb8"
-					(reference "R1")
+					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -4192,7 +4190,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole")
-		(at 152.4 123.19 0)
+		(at 250.0346 149.3044 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4202,8 +4200,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a53e5793-6859-4dbf-a620-6a96856484c3")
-		(property "Reference" "H4"
-			(at 154.94 121.9199 0)
+		(property "Reference" "H3"
+			(at 252.5746 148.0343 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4214,7 +4212,7 @@
 			)
 		)
 		(property "Value" "MountingHole"
-			(at 154.94 124.4599 0)
+			(at 252.5746 150.5743 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4225,7 +4223,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 152.4 123.19 0)
+			(at 250.0346 149.3044 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4236,7 +4234,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 152.4 123.19 0)
+			(at 250.0346 149.3044 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4247,7 +4245,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
-			(at 152.4 123.19 0)
+			(at 250.0346 149.3044 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4260,7 +4258,7 @@
 		(instances
 			(project "MCU Datalogger"
 				(path "/674ac898-d32a-41d6-80bb-f2358794dcb8"
-					(reference "H4")
+					(reference "H3")
 					(unit 1)
 				)
 			)
@@ -4268,7 +4266,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole")
-		(at 152.4 106.68 0)
+		(at 250.0346 132.7944 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4279,7 +4277,7 @@
 		(fields_autoplaced yes)
 		(uuid "aa640dbc-f1a4-42d3-8f4a-a0ea6e5b48c5")
 		(property "Reference" "H2"
-			(at 154.94 105.4099 0)
+			(at 252.5746 131.5243 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4290,7 +4288,7 @@
 			)
 		)
 		(property "Value" "MountingHole"
-			(at 154.94 107.9499 0)
+			(at 252.5746 134.0643 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4301,7 +4299,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 152.4 106.68 0)
+			(at 250.0346 132.7944 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4312,7 +4310,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 152.4 106.68 0)
+			(at 250.0346 132.7944 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4323,7 +4321,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
-			(at 152.4 106.68 0)
+			(at 250.0346 132.7944 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4344,7 +4342,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 172.72 50.8 0)
+		(at 172.72 45.212 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4355,7 +4353,7 @@
 		(fields_autoplaced yes)
 		(uuid "ab0c283a-d15f-4b41-ba3f-29914e5e8d33")
 		(property "Reference" "D1"
-			(at 171.1325 44.45 0)
+			(at 171.1325 38.862 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4365,7 +4363,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 171.1325 46.99 0)
+			(at 171.1325 41.402 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4375,7 +4373,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 172.72 50.8 0)
+			(at 172.72 45.212 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4386,7 +4384,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 172.72 50.8 0)
+			(at 172.72 45.212 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4397,7 +4395,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 172.72 50.8 0)
+			(at 172.72 45.212 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4408,7 +4406,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 172.72 50.8 0)
+			(at 172.72 45.212 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4435,7 +4433,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 100.5997 73.0968 0)
+		(at 94.488 47.752 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4445,8 +4443,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b260d774-977e-4189-96f7-58b09d2759b7")
-		(property "Reference" "R3"
-			(at 103.1397 71.8267 0)
+		(property "Reference" "R1"
+			(at 97.028 46.4819 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4457,7 +4455,7 @@
 			)
 		)
 		(property "Value" "R"
-			(at 103.1397 74.3667 0)
+			(at 97.028 49.0219 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4468,7 +4466,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 98.8217 73.0968 90)
+			(at 92.71 47.752 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4479,7 +4477,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 100.5997 73.0968 0)
+			(at 94.488 47.752 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4490,7 +4488,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 100.5997 73.0968 0)
+			(at 94.488 47.752 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4509,7 +4507,7 @@
 		(instances
 			(project "MCU Datalogger"
 				(path "/674ac898-d32a-41d6-80bb-f2358794dcb8"
-					(reference "R3")
+					(reference "R1")
 					(unit 1)
 				)
 			)
@@ -4517,7 +4515,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 152.4 73.66 0)
+		(at 118.872 47.752 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4528,7 +4526,7 @@
 		(fields_autoplaced yes)
 		(uuid "b954e7df-9f32-46ee-94be-3a4d52327c6a")
 		(property "Reference" "C1"
-			(at 156.21 72.3899 0)
+			(at 122.682 46.4819 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4539,7 +4537,7 @@
 			)
 		)
 		(property "Value" "C"
-			(at 156.21 74.9299 0)
+			(at 122.682 49.0219 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4550,7 +4548,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 153.3652 77.47 0)
+			(at 119.8372 51.562 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4561,7 +4559,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 152.4 73.66 0)
+			(at 118.872 47.752 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4572,7 +4570,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 152.4 73.66 0)
+			(at 118.872 47.752 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4599,7 +4597,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 163.7423 73.8036 0)
+		(at 151.13 57.912 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4610,7 +4608,7 @@
 		(fields_autoplaced yes)
 		(uuid "ba3f9a0b-0627-48dd-9f97-77b2808be034")
 		(property "Reference" "C2"
-			(at 167.5523 72.5335 0)
+			(at 154.94 56.6419 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4621,7 +4619,7 @@
 			)
 		)
 		(property "Value" "C"
-			(at 167.5523 75.0735 0)
+			(at 154.94 59.1819 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4632,7 +4630,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 164.7075 77.6136 0)
+			(at 152.0952 61.722 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4643,7 +4641,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 163.7423 73.8036 0)
+			(at 151.13 57.912 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4654,7 +4652,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 163.7423 73.8036 0)
+			(at 151.13 57.912 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4681,7 +4679,7 @@
 	)
 	(symbol
 		(lib_id "DS1337S_:DS1337S_")
-		(at 116.84 172.72 0)
+		(at 65.532 56.388 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4691,8 +4689,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dc4ee1a4-d09d-4c6c-91e2-3dace552e724")
-		(property "Reference" "U3"
-			(at 116.84 152.4 0)
+		(property "Reference" "U2"
+			(at 65.532 36.068 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4702,7 +4700,7 @@
 			)
 		)
 		(property "Value" "DS1337S_"
-			(at 116.84 154.94 0)
+			(at 65.532 38.608 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4712,7 +4710,7 @@
 			)
 		)
 		(property "Footprint" "DS1337S_:SOIC127P600X175-8N"
-			(at 116.84 172.72 0)
+			(at 65.532 56.388 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4724,7 +4722,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 116.84 172.72 0)
+			(at 65.532 56.388 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4735,7 +4733,7 @@
 			)
 		)
 		(property "Description" "I²C Serial Real-Time Clock"
-			(at 116.84 172.72 0)
+			(at 65.532 56.388 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4747,7 +4745,7 @@
 			)
 		)
 		(property "MF" "Analog Devices"
-			(at 116.84 172.72 0)
+			(at 65.532 56.388 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4759,7 +4757,7 @@
 			)
 		)
 		(property "Package" "SOIC-8 Maxim"
-			(at 116.84 172.72 0)
+			(at 65.532 56.388 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4771,7 +4769,7 @@
 			)
 		)
 		(property "Price" "None"
-			(at 116.84 172.72 0)
+			(at 65.532 56.388 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4783,7 +4781,7 @@
 			)
 		)
 		(property "SnapEDA_Link" "https://www.snapeda.com/parts/DS1337S+/Analog+Devices/view-part/?ref=snap"
-			(at 116.84 172.72 0)
+			(at 65.532 56.388 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4795,7 +4793,7 @@
 			)
 		)
 		(property "MP" "DS1337S+"
-			(at 116.84 172.72 0)
+			(at 65.532 56.388 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4807,7 +4805,7 @@
 			)
 		)
 		(property "Availability" "In Stock"
-			(at 116.84 172.72 0)
+			(at 65.532 56.388 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4819,7 +4817,7 @@
 			)
 		)
 		(property "Check_prices" "https://www.snapeda.com/parts/DS1337S+/Analog+Devices/view-part/?ref=eda"
-			(at 116.84 172.72 0)
+			(at 65.532 56.388 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4857,7 +4855,7 @@
 		(instances
 			(project "MCU Datalogger"
 				(path "/674ac898-d32a-41d6-80bb-f2358794dcb8"
-					(reference "U3")
+					(reference "U2")
 					(unit 1)
 				)
 			)
@@ -4865,7 +4863,7 @@
 	)
 	(symbol
 		(lib_id "Device:Crystal")
-		(at 232.41 104.14 0)
+		(at 172.72 66.802 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4875,28 +4873,30 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ef32a8a7-2ad7-464c-86fa-20a98941779c")
-		(property "Reference" "Y1"
-			(at 232.41 96.52 0)
+		(property "Reference" "Y2"
+			(at 176.53 65.5319 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Value" "Crystal"
-			(at 232.41 99.06 0)
+			(at 176.53 68.0719 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
-			(at 232.41 104.14 0)
+			(at 172.72 66.802 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4907,7 +4907,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 232.41 104.14 0)
+			(at 172.72 66.802 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4918,7 +4918,7 @@
 			)
 		)
 		(property "Description" "Two pin crystal"
-			(at 232.41 104.14 0)
+			(at 172.72 66.802 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4937,7 +4937,7 @@
 		(instances
 			(project "MCU Datalogger"
 				(path "/674ac898-d32a-41d6-80bb-f2358794dcb8"
-					(reference "Y1")
+					(reference "Y2")
 					(unit 1)
 				)
 			)
@@ -4945,7 +4945,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole")
-		(at 152.4 96.52 0)
+		(at 250.0346 122.6344 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4956,7 +4956,7 @@
 		(fields_autoplaced yes)
 		(uuid "f83f02e7-1733-476f-ae0e-ac8c956c9412")
 		(property "Reference" "H1"
-			(at 154.94 95.2499 0)
+			(at 252.5746 121.3643 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4967,7 +4967,7 @@
 			)
 		)
 		(property "Value" "MountingHole"
-			(at 154.94 97.7899 0)
+			(at 252.5746 123.9043 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4978,7 +4978,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 152.4 96.52 0)
+			(at 250.0346 122.6344 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4989,7 +4989,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 152.4 96.52 0)
+			(at 250.0346 122.6344 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5000,7 +5000,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
-			(at 152.4 96.52 0)
+			(at 250.0346 122.6344 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5020,8 +5020,8 @@
 		)
 	)
 	(sheet
-		(at 229.87 115.57)
-		(size 41.91 46.99)
+		(at 177.038 112.776)
+		(size 37.338 42.164)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -5036,7 +5036,7 @@
 		)
 		(uuid "6aeec538-3e8e-43df-84a7-71ad1d93f05b")
 		(property "Sheetname" "Connectors"
-			(at 229.87 114.8584 0)
+			(at 177.038 112.0644 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5047,7 +5047,7 @@
 			)
 		)
 		(property "Sheetfile" "connectors.kicad_sch"
-			(at 229.87 163.1446 0)
+			(at 177.038 155.5246 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

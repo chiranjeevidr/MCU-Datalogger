@@ -658,13 +658,17 @@
         "uuid": "674ac898-d32a-41d6-80bb-f2358794dcb8"
       }
     ],
-    "used_designators": "",
+    "used_designators": "U1-4,J1-4,R1-7,C1-5,D1-2,BT1,Y1-2,H1-4",
     "variants": []
   },
   "sheets": [
     [
       "674ac898-d32a-41d6-80bb-f2358794dcb8",
       "MCU Datalogger"
+    ],
+    [
+      "6aeec538-3e8e-43df-84a7-71ad1d93f05b",
+      "Connectors"
     ]
   ],
   "text_variables": {

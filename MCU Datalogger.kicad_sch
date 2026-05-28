@@ -2685,7 +2685,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "330"
 			(at 242.57 66.8019 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2721,6 +2721,16 @@
 		(property "Description" "Resistor"
 			(at 240.03 65.532 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purpose" ""
+			(at 240.03 65.532 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2974,7 +2984,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "330"
 			(at 151.13 42.2928 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3017,6 +3027,16 @@
 				)
 			)
 		)
+		(property "Purpose" ""
+			(at 151.13 45.212 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "8361366d-3686-4671-ac0a-0a077184c45e")
 		)
@@ -3045,7 +3065,7 @@
 		(fields_autoplaced yes)
 		(uuid "277f9ddb-3b9d-42b0-b2f2-19176be4db2e")
 		(property "Reference" "Y1"
-			(at 36.322 52.5779 90)
+			(at 36.83 52.5779 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3055,8 +3075,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Crystal"
-			(at 36.322 55.1179 90)
+		(property "Value" "32.768 KHz"
+			(at 36.83 55.1179 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3091,6 +3111,16 @@
 		(property "Description" "Two pin crystal"
 			(at 32.512 53.848 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purpose" ""
+			(at 32.512 53.848 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3440,7 +3470,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "10K"
 			(at 173.228 91.1712 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3483,6 +3513,16 @@
 				)
 			)
 		)
+		(property "Purpose" ""
+			(at 173.228 94.234 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "84a54faf-1653-4365-bb45-4cdd3aa88a84")
 		)
@@ -3500,7 +3540,7 @@
 	)
 	(symbol
 		(lib_id "Memory_EEPROM:24LC1025")
-		(at 83.058 130.302 0)
+		(at 81.788 133.35 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3511,7 +3551,7 @@
 		(fields_autoplaced yes)
 		(uuid "3e0542f3-ac28-4935-b27d-09b80fa68360")
 		(property "Reference" "U3"
-			(at 85.2013 120.142 0)
+			(at 83.9313 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3522,7 +3562,7 @@
 			)
 		)
 		(property "Value" "24LC1025"
-			(at 85.2013 122.682 0)
+			(at 83.9313 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3533,7 +3573,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 83.058 130.302 0)
+			(at 81.788 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3544,7 +3584,7 @@
 			)
 		)
 		(property "Datasheet" "http://ww1.microchip.com/downloads/en/DeviceDoc/21941B.pdf"
-			(at 83.058 130.302 0)
+			(at 81.788 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3555,7 +3595,7 @@
 			)
 		)
 		(property "Description" "I2C Serial EEPROM, 1024Kb, DIP-8/SOIC-8/TSSOP-8/DFN-8"
-			(at 83.058 130.302 0)
+			(at 81.788 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3621,7 +3661,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C_Polarized"
+		(property "Value" "100nF"
 			(at 255.27 44.3229 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3665,6 +3705,16 @@
 				)
 			)
 		)
+		(property "Purpose" ""
+			(at 251.46 43.942 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c936c6f3-6cf7-4c29-84c9-154a7b1192c8")
 		)
@@ -3682,7 +3732,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 105.156 129.794 0)
+		(at 103.886 132.842 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3693,7 +3743,7 @@
 		(fields_autoplaced yes)
 		(uuid "4c501d03-57ca-424c-a759-e80231ad9b84")
 		(property "Reference" "R3"
-			(at 107.696 128.5239 0)
+			(at 106.426 131.5719 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3703,8 +3753,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
-			(at 107.696 131.0639 0)
+		(property "Value" "4.7K"
+			(at 106.426 134.1119 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3715,7 +3765,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 103.378 129.794 90)
+			(at 102.108 132.842 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3726,7 +3776,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 105.156 129.794 0)
+			(at 103.886 132.842 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3737,8 +3787,18 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 105.156 129.794 0)
+			(at 103.886 132.842 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purpose" ""
+			(at 103.886 132.842 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3764,7 +3824,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 119.126 130.048 0)
+		(at 117.856 133.096 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3775,7 +3835,7 @@
 		(fields_autoplaced yes)
 		(uuid "523c13ae-d283-41b3-939f-f0bc29e68044")
 		(property "Reference" "R4"
-			(at 121.666 128.7779 0)
+			(at 120.396 131.8259 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3785,8 +3845,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
-			(at 121.666 131.3179 0)
+		(property "Value" "4.7K"
+			(at 120.396 134.3659 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3797,7 +3857,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 117.348 130.048 90)
+			(at 116.078 133.096 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3808,7 +3868,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 119.126 130.048 0)
+			(at 117.856 133.096 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3819,8 +3879,18 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 119.126 130.048 0)
+			(at 117.856 133.096 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purpose" ""
+			(at 117.856 133.096 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3867,7 +3937,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "22pF"
 			(at 154.94 79.5019 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3903,6 +3973,16 @@
 		(property "Description" "Unpolarized capacitor"
 			(at 151.13 78.232 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purpose" ""
+			(at 151.13 78.232 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3948,7 +4028,7 @@
 				)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "0.1uF"
 			(at 172.72 26.162 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3991,6 +4071,16 @@
 				)
 			)
 		)
+		(property "Purpose" ""
+			(at 172.72 31.242 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d56e782d-2365-4b45-a912-358d2a1d7039")
 		)
@@ -4008,7 +4098,7 @@
 	)
 	(symbol
 		(lib_id "Memory_EEPROM:24LC1025")
-		(at 51.0444 130.302 0)
+		(at 49.7744 133.35 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4019,7 +4109,7 @@
 		(fields_autoplaced yes)
 		(uuid "93ebe693-ddc8-4f99-850a-dd9a0798c357")
 		(property "Reference" "U1"
-			(at 53.1877 120.142 0)
+			(at 51.9177 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4030,7 +4120,7 @@
 			)
 		)
 		(property "Value" "24LC1025"
-			(at 53.1877 122.682 0)
+			(at 51.9177 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4041,7 +4131,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 51.0444 130.302 0)
+			(at 49.7744 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4052,7 +4142,7 @@
 			)
 		)
 		(property "Datasheet" "http://ww1.microchip.com/downloads/en/DeviceDoc/21941B.pdf"
-			(at 51.0444 130.302 0)
+			(at 49.7744 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4063,7 +4153,7 @@
 			)
 		)
 		(property "Description" "I2C Serial EEPROM, 1024Kb, DIP-8/SOIC-8/TSSOP-8/DFN-8"
-			(at 51.0444 130.302 0)
+			(at 49.7744 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4129,7 +4219,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "10K"
 			(at 106.68 48.7679 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4165,6 +4255,16 @@
 		(property "Description" "Resistor"
 			(at 104.14 47.498 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purpose" ""
+			(at 104.14 47.498 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4454,7 +4554,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "10K"
 			(at 97.028 49.0219 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4490,6 +4590,16 @@
 		(property "Description" "Resistor"
 			(at 94.488 47.752 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purpose" ""
+			(at 94.488 47.752 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4536,7 +4646,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "0.1uF"
 			(at 122.682 49.0219 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4572,6 +4682,16 @@
 		(property "Description" "Unpolarized capacitor"
 			(at 118.872 47.752 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purpose" ""
+			(at 118.872 47.752 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4618,7 +4738,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "22pF"
 			(at 154.94 59.1819 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4654,6 +4774,16 @@
 		(property "Description" "Unpolarized capacitor"
 			(at 151.13 57.912 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purpose" ""
+			(at 151.13 57.912 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4884,7 +5014,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Crystal"
+		(property "Value" "16 MHz"
 			(at 176.53 68.0719 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4920,6 +5050,16 @@
 		(property "Description" "Two pin crystal"
 			(at 172.72 66.802 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purpose" ""
+			(at 172.72 66.802 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

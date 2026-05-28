@@ -240,7 +240,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "1"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -511,6 +511,16 @@
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "line_style": 0,
+        "name": "Power",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "tuning_profile": "",
+        "wire_width": 6
       }
     ],
     "meta": {
@@ -645,14 +655,21 @@
       {
         "filename": "MCU Datalogger.kicad_sch",
         "name": "MCU Datalogger",
-        "uuid": "00000000-0000-0000-0000-000000000000"
+        "uuid": "674ac898-d32a-41d6-80bb-f2358794dcb8"
       }
     ],
     "used_designators": "",
     "variants": []
   },
-  "sheets": [],
-  "text_variables": {},
+  "sheets": [
+    [
+      "674ac898-d32a-41d6-80bb-f2358794dcb8",
+      "MCU Datalogger"
+    ]
+  ],
+  "text_variables": {
+    "project_name": "MCU Datalogger with memory and clock"
+  },
   "tuning_profiles": {
     "meta": {
       "version": 0

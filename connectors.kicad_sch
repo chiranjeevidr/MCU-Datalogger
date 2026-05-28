@@ -1011,9 +1011,262 @@
 			(embedded_fonts no)
 		)
 	)
+	(hierarchical_label "MISO"
+		(shape output)
+		(at 93.98 95.25 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "007d7fd4-0d92-410f-9dd9-c3f3586bb4fd")
+	)
+	(hierarchical_label "D3"
+		(shape bidirectional)
+		(at 64.77 91.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0822fdaf-2b2f-4b8b-b504-5972cc43326e")
+	)
+	(hierarchical_label "D2"
+		(shape bidirectional)
+		(at 64.77 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1ef5bba3-f7bd-458c-8a97-60a0de5e251c")
+	)
+	(hierarchical_label "MOSI"
+		(shape input)
+		(at 106.68 97.79 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "501a7fd3-8b65-4b20-ad0a-e284361f46ee")
+	)
+	(hierarchical_label "GND"
+		(shape passive)
+		(at 102.87 63.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5120c211-a216-44fd-ac9d-4436296a3e46")
+	)
+	(hierarchical_label "GND"
+		(shape passive)
+		(at 64.77 63.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "528ebccb-b1df-40c0-a2f7-174746e3d8dc")
+	)
+	(hierarchical_label "SDA"
+		(shape bidirectional)
+		(at 64.77 68.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "55a53478-6f35-4f06-a7bf-b5192e0d9b43")
+	)
+	(hierarchical_label "VCC"
+		(shape passive)
+		(at 64.77 109.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6563e3f9-dafe-4d6f-a1fa-1e92d07a4961")
+	)
+	(hierarchical_label "D7"
+		(shape bidirectional)
+		(at 64.77 101.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7303875f-d874-41ad-9f4d-f703ea2e8f49")
+	)
+	(hierarchical_label "VCC"
+		(shape passive)
+		(at 102.87 66.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "808679e3-8171-4e98-aea8-8867bfc2cb2d")
+	)
+	(hierarchical_label "VCC"
+		(shape passive)
+		(at 64.77 66.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "809b357e-be42-4629-9af4-e9e3460928c6")
+	)
+	(hierarchical_label "SCK"
+		(shape passive)
+		(at 93.98 97.79 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8986481f-6d1b-48b5-91da-347e925bb7d8")
+	)
+	(hierarchical_label "RX"
+		(shape input)
+		(at 102.87 68.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "972cf295-4270-447e-aae3-d4c6cb727ac1")
+	)
+	(hierarchical_label "D6"
+		(shape bidirectional)
+		(at 64.77 99.06 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ae8a2a2a-8099-43af-a302-859304d3ceaf")
+	)
+	(hierarchical_label "RESET"
+		(shape passive)
+		(at 93.98 100.33 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "af02d54d-bcef-4bb4-b208-e9f01d6e9542")
+	)
+	(hierarchical_label "GND"
+		(shape passive)
+		(at 106.68 100.33 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b22858c8-d706-4911-ae06-9284334631ab")
+	)
+	(hierarchical_label "SCK"
+		(shape passive)
+		(at 64.77 71.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b25ca994-6bb0-4f6b-b73f-8cc44febe3cc")
+	)
+	(hierarchical_label "D5"
+		(shape bidirectional)
+		(at 64.77 96.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b668ab42-3cf4-4e32-b4c8-27cdd8fba2be")
+	)
+	(hierarchical_label "D4"
+		(shape bidirectional)
+		(at 64.77 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b9520a41-893f-44cf-af35-d8c32e02281e")
+	)
+	(hierarchical_label "VCC"
+		(shape passive)
+		(at 106.68 95.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "efb97f1a-ad7a-439e-8aab-6f56934d4a54")
+	)
+	(hierarchical_label "TX"
+		(shape output)
+		(at 102.87 71.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f0b789d7-f23d-4034-aa9e-07fc733091d9")
+	)
+	(hierarchical_label "D8"
+		(shape bidirectional)
+		(at 64.77 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f238d7d6-06eb-428c-a992-acdc8ed466da")
+	)
+	(hierarchical_label "GND"
+		(shape passive)
+		(at 64.77 106.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f7003bc8-9b00-4785-ad41-4c47c571348f")
+	)
 	(symbol
 		(lib_id "Connector:Conn_01x04_Pin")
-		(at 101.6 78.74 0)
+		(at 59.69 66.04 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1023,7 +1276,7 @@
 		(dnp no)
 		(uuid "1d7ce717-ad5e-4951-9419-bcf136ff8c33")
 		(property "Reference" "J1"
-			(at 102.235 71.12 0)
+			(at 60.325 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1033,7 +1286,7 @@
 			)
 		)
 		(property "Value" "Conn_01x04_Pin"
-			(at 102.235 73.66 0)
+			(at 60.325 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1043,7 +1296,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
-			(at 101.6 78.74 0)
+			(at 59.69 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1054,7 +1307,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 101.6 78.74 0)
+			(at 59.69 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1065,7 +1318,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x04, script generated"
-			(at 101.6 78.74 0)
+			(at 59.69 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1076,7 +1329,7 @@
 			)
 		)
 		(property "Purpose" "I2C"
-			(at 104.14 86.36 0)
+			(at 62.23 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1108,7 +1361,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x04_Pin")
-		(at 123.19 78.74 0)
+		(at 97.79 66.04 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1118,7 +1371,7 @@
 		(dnp no)
 		(uuid "517324be-c5c0-4e01-93f3-b53b59609289")
 		(property "Reference" "J3"
-			(at 123.825 71.12 0)
+			(at 98.425 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1128,7 +1381,7 @@
 			)
 		)
 		(property "Value" "Conn_01x04_Pin"
-			(at 123.825 73.66 0)
+			(at 98.425 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1138,7 +1391,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
-			(at 123.19 78.74 0)
+			(at 97.79 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1149,7 +1402,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 123.19 78.74 0)
+			(at 97.79 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1160,7 +1413,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x04, script generated"
-			(at 123.19 78.74 0)
+			(at 97.79 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1171,7 +1424,7 @@
 			)
 		)
 		(property "Purpose" "Serial UART"
-			(at 125.73 86.36 0)
+			(at 100.33 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1203,7 +1456,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x09_Pin")
-		(at 102.87 106.68 0)
+		(at 59.69 99.06 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1213,7 +1466,7 @@
 		(dnp no)
 		(uuid "aaf56488-35d7-464a-9006-a94e2be719cb")
 		(property "Reference" "J2"
-			(at 103.505 88.9 0)
+			(at 60.325 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1223,7 +1476,7 @@
 			)
 		)
 		(property "Value" "Conn_01x09_Pin"
-			(at 104.14 92.71 0)
+			(at 60.96 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1233,7 +1486,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x09_P2.54mm_Vertical"
-			(at 102.87 106.68 0)
+			(at 59.69 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1244,7 +1497,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 102.87 106.68 0)
+			(at 59.69 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1255,7 +1508,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x09, script generated"
-			(at 102.87 106.68 0)
+			(at 59.69 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1266,7 +1519,7 @@
 			)
 		)
 		(property "Purpose" "GPIO "
-			(at 105.41 120.65 0)
+			(at 62.23 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1313,7 +1566,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_02x03_Odd_Even")
-		(at 125.73 107.95 0)
+		(at 99.06 97.79 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1323,7 +1576,7 @@
 		(dnp no)
 		(uuid "d4d7658d-9238-49cf-912b-34ac1a550a97")
 		(property "Reference" "J4"
-			(at 127 99.06 0)
+			(at 100.33 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1333,7 +1586,7 @@
 			)
 		)
 		(property "Value" "Conn_02x03_Odd_Even"
-			(at 127 101.6 0)
+			(at 100.33 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1343,7 +1596,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical"
-			(at 125.73 107.95 0)
+			(at 99.06 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1354,7 +1607,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 125.73 107.95 0)
+			(at 99.06 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1365,7 +1618,7 @@
 			)
 		)
 		(property "Description" "Generic connector, double row, 02x03, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 125.73 107.95 0)
+			(at 99.06 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1376,7 +1629,7 @@
 			)
 		)
 		(property "Purpose" "ICSP"
-			(at 127 115.57 0)
+			(at 100.33 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

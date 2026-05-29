@@ -3211,6 +3211,16 @@
 	)
 	(wire
 		(pts
+			(xy 182.88 153.67) (xy 184.15 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ee356e3-dc56-4316-b802-67493b7b572d")
+	)
+	(wire
+		(pts
 			(xy 114.3 142.24) (xy 114.3 138.43)
 		)
 		(stroke
@@ -3281,6 +3291,16 @@
 	)
 	(wire
 		(pts
+			(xy 182.88 148.59) (xy 184.15 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4440b350-b5bb-477a-a27f-8445dd0aeff6")
+	)
+	(wire
+		(pts
 			(xy 234.95 82.55) (xy 234.95 86.36)
 		)
 		(stroke
@@ -3338,16 +3358,6 @@
 			(type default)
 		)
 		(uuid "4d496438-74f1-4c6c-99a3-d09f1ed13f1e")
-	)
-	(wire
-		(pts
-			(xy 182.88 148.59) (xy 184.15 148.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4f437dbf-d10f-44be-8fee-cf46a90ac42a")
 	)
 	(wire
 		(pts
@@ -3558,16 +3568,6 @@
 			(type default)
 		)
 		(uuid "80dc64b4-f29e-48f5-bc7b-5c0be7625617")
-	)
-	(wire
-		(pts
-			(xy 182.88 153.67) (xy 184.15 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "84a6ce52-14e8-48dc-9de6-ce81444b1665")
 	)
 	(wire
 		(pts
@@ -4220,7 +4220,7 @@
 		(uuid "1f39c20f-c5c2-4314-ab9e-31abad9008c4")
 	)
 	(label "MOSI"
-		(at 182.88 148.59 180)
+		(at 182.88 153.67 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4420,7 +4420,7 @@
 		(uuid "78eab575-b136-4a74-bd5e-a02ee33ed38e")
 	)
 	(label "SDA"
-		(at 46.99 57.15 180)
+		(at 46.99 64.77 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4500,7 +4500,7 @@
 		(uuid "b3819e58-e50f-4af2-916c-d3308c48b0b5")
 	)
 	(label "SCK"
-		(at 46.99 64.77 180)
+		(at 46.99 57.15 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4550,7 +4550,7 @@
 		(uuid "ca771e34-e1aa-4e5c-a33f-d42f1b390d51")
 	)
 	(label "MISO"
-		(at 182.88 153.67 180)
+		(at 182.88 148.59 180)
 		(effects
 			(font
 				(size 1.27 1.27)

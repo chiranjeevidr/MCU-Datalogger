@@ -3057,6 +3057,16 @@
 	)
 	(wire
 		(pts
+			(xy 182.88 137.16) (xy 184.15 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "00efc474-1c68-4927-aa36-85c9503fb088")
+	)
+	(wire
+		(pts
 			(xy 109.22 52.07) (xy 102.87 52.07)
 		)
 		(stroke
@@ -4606,7 +4616,7 @@
 		(uuid "e090a977-0dc1-41ad-821f-b8ba5e70db39")
 	)
 	(label "SCL"
-		(at 184.15 137.16 180)
+		(at 182.88 137.16 180)
 		(effects
 			(font
 				(size 1.27 1.27)

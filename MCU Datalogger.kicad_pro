@@ -565,7 +565,7 @@
       "idf": "",
       "netlist": "",
       "plot": "Gerber/",
-      "specctra_dsn": "",
+      "specctra_dsn": "MCU Datalogger.dsn",
       "vrml": ""
     },
     "page_layout_descr_file": ""
